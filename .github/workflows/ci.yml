@@ -16,7 +16,7 @@ jobs:
       JOOMLA_VERSION: 5.4.5
     steps:
       - name: Check out repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Set up PHP
         uses: shivammathur/setup-php@v2
